@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://markitchi.github.io/obsidian-from-zero-to-power-user/sitemap.xml
